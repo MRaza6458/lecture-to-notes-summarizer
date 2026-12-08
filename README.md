@@ -31,3 +31,5 @@ This project is an AI-powered lecture-to-notes summarizer developed using Python
 4. Enter your API key in the local Python file.
 5. Run `lecture_to_notes_summarizer.py`.
 
+## Project Information
+This application was developed as a final group project for MIS 310 at Central Connecticut State University during the Fall 2026 semester.
